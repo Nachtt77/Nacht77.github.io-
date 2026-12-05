@@ -1,0 +1,60 @@
+Multi-shot sequence. Cuts as specified per shot. Handheld iPhone feel, minimal movement. Vertical 9:16.
+
+References: Image 1 = the living room (setting for SHOT 1). Image 2 = THE PRODUCT: rose tree lamp, black twisted branches on a flat square black base, about 20 pale-pink foam roses each with a warm LED inside, black cable. Image 3 = the bedroom (setting for SHOTS 3-5). The product must match Image 2 exactly in every shot where it appears: same branch shape, same number and color of roses, same black square base. Never invent another design.
+
+SHOT-BY-SHOT EFFECTS TIMELINE
+
+SHOT 1 (0.0-5.0s) - The DIY fail
+- EFFECT: hands-only close-up + comedic imperfection
+- On the rustic wooden coffee table of the living room from Image 1 (grey sofa, white walls, dark wooden beams, polished concrete floor softly out of focus behind), a woman's hands (natural nails, thin gold ring, beige knit sleeve) try to tape loose pink artificial roses onto a plain cheap white table lamp with clear sticky tape.
+- The tape tangles and sticks to her fingers, she tears it clumsily, a rose sags sideways and falls onto the table, another hangs upside down. Visible crooked tape strips everywhere. The result looks clearly bad and amateur.
+- Camera: high angle, tight on the hands and lamp, slight handheld micro-shake, natural daylight from the big windows.
+- Exit: hard cut.
+
+SHOT 2 (5.0-7.0s) - The plug
+- EFFECT: fast macro insert
+- Extreme close-up on a white wall with a standard American (US, NEMA 5-15) electrical outlet: two vertical flat slots and one round ground hole, white plastic cover plate with screws.
+- The same woman's hand (same gold ring, same beige knit sleeve) quickly pushes the black plug of the Image 2 lamp cable into the outlet in one confident motion. Small click.
+- Camera: static, very tight, quick and punchy.
+- Exit: hard cut on the click.
+
+SHOT 3 (7.0-10.0s) - The reveal - SIGNATURE VISUAL EFFECT
+- EFFECT: light-up reveal
+- The bedroom from Image 3: walnut wood bed with white linen and olive green throw, matching walnut nightstand with brass knobs, cream walls, framed landscape print, warm evening light. The product from Image 2 stands on the left nightstand (in place of the ceramic lamp).
+- All the roses switch on at once and glow warm pink-orange from the inside, softly lighting the nightstand and wall.
+- Camera: medium shot, eye level with the nightstand, bed visible on the side, very slow push-in.
+- Exit: hard cut.
+
+SHOT 4 (10.0-12.5s) - Glow detail
+- EFFECT: macro close-up + shallow depth of field
+- Close-up of the glowing roses of the product: foam petal texture, warm LED light inside each rose, black branches, bokeh of the bedroom behind.
+- Camera: slow lateral slide, real time.
+- Exit: hard cut.
+
+SHOT 5 (12.5-15.0s) - Cozy final
+- EFFECT: ambience wide + hold
+- Wider three-quarter angle: the glowing rose tree lamp on the walnut nightstand next to the made bed, room dimmed, the lamp is the main warm light source of the cozy bedroom. Hold still to the end.
+
+MASTER EFFECTS INVENTORY
+1. Hands-only close-up (used 2x - shots 1, 2): keeps the same woman faceless and consistent.
+2. Comedic DIY imperfection (used 1x - shot 1): sets up the problem.
+3. Fast macro insert (used 1x - shot 2): rhythm break before the reveal.
+4. Light-up reveal (used 1x - shot 3): signature moment, product turns on.
+5. Macro + shallow depth of field (used 1x - shot 4): product quality.
+6. Slow push-in / lateral slide (used 2x - shots 3, 4): gentle motion in the payoff.
+7. Hard cuts (used 4x): between every shot.
+
+EFFECTS DENSITY MAP
+0-5s = MEDIUM DENSITY (close-up, handheld shake, comedic fail - 3 effects in 5s)
+5-7s = HIGH DENSITY (macro insert, fast motion, hard cut in, hard cut out - 4 effects in 2s)
+7-12.5s = MEDIUM DENSITY (light-up reveal, push-in, macro bokeh - 3 effects in 5.5s)
+12.5-15s = LOW DENSITY (clean hold)
+
+ENERGY ARC
+Act 1 (0-5s): relatable frustration, a homemade attempt that clearly fails.
+Act 2 (5-7s): the quick switch, one plug and it is done.
+Act 3 (7-15s): warm payoff, the real product glowing in a cozy bedroom, ending calm.
+
+Constraints: no text, no captions, no logos, no on-screen graphics. No face shown, hands only in shots 1 and 2. Hands keep five fingers, no morphing. The product never changes design. Natural ambient sound only: tape tearing, a rose falling, plug click, soft room tone. No music, no voiceover.
+
+Ultra realistic UGC iPhone quality.
