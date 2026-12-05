@@ -4,6 +4,8 @@
 
 **Qualité : toujours générer les vidéos dans la résolution la plus basse disponible (480p), sauf si l'utilisateur demande explicitement autre chose.**
 
+**Une seule génération par demande : une vidéo, pas de variantes ni de doublons (count = 1). Si l'utilisateur demande un autre modèle pour une vidéo déjà lancée, demander d'abord s'il faut garder la première, et ne jamais en lancer plusieurs sans son accord explicite.**
+
 Pour toute génération de vidéos IA avec Higgsfield, utiliser les ressources du Google Drive de l'utilisateur, dossier **« Saved from Chrome »** (id `1qWZ1_KiySoXR38xgIGNa1_mCAOISkiCL`) :
 
 | Fichier | ID Drive |
