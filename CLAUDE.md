@@ -2,6 +2,8 @@
 
 ## Génération de vidéos IA (Higgsfield)
 
+**Qualité : toujours générer les vidéos dans la résolution la plus basse disponible (480p), sauf si l'utilisateur demande explicitement autre chose.**
+
 Pour toute génération de vidéos IA avec Higgsfield, utiliser les ressources du Google Drive de l'utilisateur, dossier **« Saved from Chrome »** (id `1qWZ1_KiySoXR38xgIGNa1_mCAOISkiCL`) :
 
 | Fichier | ID Drive |
